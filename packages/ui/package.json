@@ -1,0 +1,19 @@
+{
+  "name": "@acme/ui",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "sideEffects": false,
+  "peerDependencies": {
+    "react": ">=18.2.0 || >=19.0.0",
+    "react-dom": ">=18.2.0 || >=19.0.0",
+    "@mui/material": ">=5.15.0 || >=6.0.0",
+    "@mui/icons-material": ">=5.15.0 || >=6.0.0",
+    "framer-motion": ">=10.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json --outDir dist",
+    "lint": "echo 'ui lint via root'"
+  }
+}

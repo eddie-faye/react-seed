@@ -1,0 +1,11 @@
+{
+  "*.{js,jsx,ts,tsx}": [
+    "eslint --fix"
+  ],
+  "*.{ts,tsx}": [
+    "tslint --fix -c packages/tslint-config/tslint.json"
+  ],
+  "*.{json,css,md,yml,yaml}": [
+    "prettier -w"
+  ]
+}

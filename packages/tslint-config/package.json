@@ -1,0 +1,7 @@
+{
+  "name": "@acme/tslint-config",
+  "version": "0.1.0",
+  "private": true,
+  "files": ["tslint.json"],
+  "license": "MIT"
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Cross-platform Demo",
+  "openDialog": "Open dialog",
+  "dialogTitle": "Hello",
+  "dialogContent": "This is a cross-platform animated dialog.",
+  "close": "Close",
+  "switchLocale": "Switch to Chinese"
+}
