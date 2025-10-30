@@ -1,0 +1,9 @@
+{
+  "home": {
+    "title": "Welcome",
+    "openDialog": "Open Dialog",
+    "dialogTitle": "Animated Dialog",
+    "dialogContent": "This dialog supports animation and closes on back.",
+    "close": "Close"
+  }
+}

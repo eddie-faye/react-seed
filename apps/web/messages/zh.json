@@ -1,0 +1,9 @@
+{
+  "home": {
+    "title": "欢迎",
+    "openDialog": "打开对话框",
+    "dialogTitle": "带动画的对话框",
+    "dialogContent": "该对话框带动画，按返回键可关闭。",
+    "close": "关闭"
+  }
+}
